@@ -1,0 +1,13 @@
+{
+  "name": "ai-dlc-plugin",
+  "owner": {
+    "name": "AI-DLC maintainers"
+  },
+  "plugins": [
+    {
+      "name": "ai-dlc",
+      "source": "./plugins/ai-dlc",
+      "description": "通用 AI 開發生命週期指南"
+    }
+  ]
+}

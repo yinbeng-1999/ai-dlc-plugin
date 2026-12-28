@@ -1,0 +1,20 @@
+{
+  "name": "ai-dlc",
+  "version": "1.1.0",
+  "description": "可依專案調整的 AI 開發生命週期指南與技能",
+  "author": {
+    "name": "AI-DLC maintainers"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI-DLC",
+    "shortDescription": "從需求到交付的可調整開發流程",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "defaultPrompt": "使用 AI-DLC 查看專案狀態並建議下一步。"
+  }
+}

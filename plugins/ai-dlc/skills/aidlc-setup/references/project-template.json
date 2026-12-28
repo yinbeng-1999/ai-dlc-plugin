@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "name": "",
+  "records_dir": "docs/aidlc",
+  "repositories": [{ "id": "main", "path": ".", "role": "project" }],
+  "profiles": [],
+  "roles": {},
+  "checks": [],
+  "approval_policy": {
+    "plan": "when_needed",
+    "review": "when_needed",
+    "close": "when_needed"
+  },
+  "approvers": { "plan": "", "review": "", "close": "" },
+  "exceptions": []
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "WORK-ID",
+  "title": "",
+  "tier": "standard",
+  "phase": "discover",
+  "status": "active",
+  "source": "",
+  "plan": "plan.md",
+  "plan_revision": "",
+  "revision": "",
+  "required_gates": [],
+  "repositories": [],
+  "phases": {
+    "discover": { "status": "pending", "evidence": "", "reason": "" },
+    "plan": { "status": "pending", "evidence": "", "reason": "" },
+    "design": { "status": "pending", "evidence": "", "reason": "" },
+    "build": { "status": "pending", "evidence": "", "reason": "" },
+    "verify": { "status": "pending", "evidence": "", "reason": "", "revision": "" },
+    "review": { "status": "pending", "evidence": "", "reason": "", "revision": "" },
+    "close": { "status": "pending", "evidence": "", "reason": "", "revision": "" }
+  },
+  "approvals": [],
+  "blockers": [],
+  "next_action": ""
+}
